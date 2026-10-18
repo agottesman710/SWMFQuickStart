@@ -24,6 +24,7 @@ Contents
    geospace_extended
    hpc
    troubleshooting
+   develop
 
 ..
    Future sections to add to the toctree above:
