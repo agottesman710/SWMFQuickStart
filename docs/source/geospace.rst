@@ -16,12 +16,13 @@ Geospace model, you can run the following command:
 
 This command sets BATSRUS to run as the Global Magnetosphere (GM) component, 
 Ridley_serial to run as the Ionosphere Electrodynamics (IE) component, and
-RCM2 to run as the Inner Magnetosphere (IM) component. After doing this, you
-can optionally run the Config.pl script with no flags to have it print out 
-the current configuration of the SWMF and verify that everything is set up
-correctly. Assuming compilers have been set up correctly, you can then simply
-run "make" to compile the SWMF and the currently active models. The -j flag can
-be used to compile in paralle, which significantly speeds up the compilation.
+the Rice Convection Model (RCM) to run as the Inner Magnetosphere (IM) 
+component. After doing this, you can optionally run the Config.pl script with 
+no flags to have it print out the current configuration of the SWMF and verify 
+that everything is set up correctly. Assuming compilers have been set up 
+correctly, you can then simply run "make" to compile the SWMF and the currently 
+active models. The -j flag can be used to compile in paralle, which 
+significantly speeds up the compilation.
 
 .. code-block:: console
 
@@ -116,6 +117,7 @@ Compile Time Options
 MHD Equations
 ~~~~~~~~~~~~~~~
 
+
 .. note::
     This section is under active development.
 
@@ -123,6 +125,16 @@ MHD Equations
 
 IE Grid Changing
 ~~~~~~~~~~~~~~~
+
+The resolution of the IE grid can be changed very easily using Config.pl. This 
+looks as follows:
+
+.. code-block:: console
+
+   $ ./Config.pl -o=IE:g=nLat,nLon
+
+Most commonly, the grid is set to 91,181 (1 degree latitude, 2 degree longitude)
+or 181,361 (0.5 degree latitude, 1 degree longitude).
 
 .. note::
     This section is under active development.

@@ -109,12 +109,14 @@ following command:
 Updating the SWMF
 -----------------
 
-The SWMF is under constant development. Nightly testing is done to ensure that 
-each model continues working correctly. The current status of these tests can
-be seen at https://herot.engin.umich.edu/SWMFTESTS/. To update every model in 
-the SWMF, you can use the gitall command. This command will perform any git 
-commands given to it for every SWMF model. For example, to update every model 
-in the SWMF, you can run the following command:
+The SWMF is under constant development and follows a rolling release model. This
+means that any updates made by developers are immediately available to all
+users. Some of these updates may break the code Nightly testing is done to 
+ensure that each model continues working correctly. The current status of these 
+tests can be seen at https://herot.engin.umich.edu/SWMFTESTS/. To update every 
+model in the SWMF, you can use the gitall command. This command will perform any 
+git commands given to it for every SWMF model. For example, to update every 
+model in the SWMF, you can run the following command:
 
 .. code-block:: console
 
@@ -132,8 +134,14 @@ date. This can be done by running the following command:
    $ make clean
    $ make -j
 
+Every now and then it may also be necessary to do a complete uninstall and 
+reinstall.  This can be done by running the following command (note that the 
+... are to be filled in with the desired settings):
 
+.. code-block:: console
 
+   $ ./Config.pl -uninstall
+   $ ./Config.pl -install=... -compiler=...
 
 
 

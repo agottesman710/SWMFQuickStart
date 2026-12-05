@@ -7,8 +7,8 @@ that are coupled in a framework style, allowing for mixing and matching differen
 models to meet any individual user's needs.
 
 If you are new to the SWMF, start with :doc:`setup` to learn how to set up your
-computer environment and install the SWMF. Then, check out :doc:`geospace` to learn
-how to run the Geospace model. 
+computer environment and install the SWMF. Then, check out :doc:`geospace` to 
+learn how to run the Geospace model. 
 
 .. note::
 
