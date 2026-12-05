@@ -92,7 +92,7 @@ command:
 
 .. code-block:: console
 
-    \#AURORA
+    #AURORA
     T           DoUseAurora
     IMP         NameAurMod
 
@@ -114,6 +114,10 @@ to the following:
 It is recommended to have all coupling frequencies between GM, IE, and IM 
 equivalent when using imp, as their processes are highly interconnected, and
 a difference in the coupling frequencies can cause artifacting in results.
+
+If #COUPLEORDER is used, it is also necessary to add the additional coupling
+to the list. For example, if only GM, IE, and IM are used, this would result
+in 6 total couplings after IM-\>IE coupling is added.
 
 .. _Particle Tracking:
 

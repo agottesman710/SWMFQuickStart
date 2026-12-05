@@ -86,6 +86,10 @@ command:
 
    $ mpirun -np N ./SWMF.exe | tee runlog
 
+For exact information on specific PARAM.in options, the SWMF manual contains
+nearly every possible command, and its suggested/optional inputs and defaults.
+https://herot.engin.umich.edu/SWMFTESTS/SWMF/doc/SWMF.pdf
+
 After a Geospace Run
 ----------------------
 
@@ -142,11 +146,93 @@ or 181,361 (0.5 degree latitude, 1 degree longitude).
 Outputs
 -----------------
 
+.. _MHD Variables:
+
+MHD Variables:
+~~~~~~
+MHD values can be saved from BATSRUS in many different ways. The geometries
+possible include but are not limited to: 
+- 1D cuts
+- 2D cuts
+- 3D output
+- Last closed field lines
+- Spherical Shells
+- Bx=0 Isosurfaces
+- Line of sight plots
+
+Any state variable can be saved, along with many other calculated products, such
+as field line connectivity, current, and variation from the planetary dipole.
+
+The exact syntax to save these can be found in the full SWMF manual (Recommended
+to ctrl/cmd-f for #SAVEPLOT).
+
+
+.. note::
+    This section is under active development.
+
+.. _Ionospheric Electrodynamics Variables:
+
+Ionospheric Electrodynamics Variables:
+~~~~~
+Ionospheric Electrodynamics variables such as conductance, potential, and 
+precipitation can be saved from the Ridley serial model using #SAVEPLOT.
+The command takes in different plot types. For primary focus on auroral
+precipitation, use the precipitation plot type:
+
+.. _code-block: console
+   #SAVEPLOT
+   1 nPlotFile
+   pre idl StringPlot
+   -1 DnSavePlot
+   60.0 DtSavePlot [sec]
+
+For minimal info (conductance and potential), use the minimum type:
+
+.. _code-block: console
+   #SAVEPLOT
+   1 nPlotFile
+   min idl StringPlot
+   -1 DnSavePlot
+   60.0 DtSavePlot [sec]
+
+For all possible outputs, use the maximum type:
+
+.. _code-block: console
+   #SAVEPLOT
+   1 nPlotFile
+   max idl StringPlot
+   -1 DnSavePlot
+   60.0 DtSavePlot [sec]
+
+What each type contains is detailed in the SWMF manual.
+
+.. _Inner Magnetosphere Variables:
+
+Inner Magnetosphere Variables:
+~~~~~
+The variables that can be saved from an inner magnetosphere model are dependent
+on the inner magnetosphere model itself. For RCM, 2d cuts can be saved with
+values such as pressure and density of each species, or 3d cuts can be saved
+with flux tube contents per species. For CIMI, many more values can be saved.
+These include: drift speeds, precipitation, 2d cuts, 4D flux, and 4D PSD. 2D
+cuts can be saved with their ionospheric or equatorial plane locations, or can
+output along l* adiabatic drift shells.
+
+The exact syntax to save these can be found in the full SWMF manual.
+
+.. note::
+    This section is under active development.
+
 .. _Virtual Magnetometers:
 
 Virtual Magnetometers
 ~~~~~~~~~~~~~~~
 
+Virtual magnetometers can be saved in two different ways. A magnetometer grid 
+can be saved, which will be calculate virtual magnetometers across a given 
+latitude and longitude range. Alternatively, a file containing specific
+magnetometer stations can be provided, and the variations in the ground magnetic
+field at those locations will be calculated.
 
 .. note::
     This section is under active development.
@@ -158,3 +244,5 @@ Satellite Extraction
 
 .. note::
     This section is under active development.
+
+.. It is also possible to save satellite extractions from certain IM models. 
