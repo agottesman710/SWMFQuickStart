@@ -2,7 +2,7 @@
 
 # -- Project information
 
-project = 'SWMF Quick Start'
+project = 'SWMF User Guide'
 copyright = '2006, University of Michigan'
 author = 'Ari Gottesman'
 

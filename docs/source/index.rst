@@ -1,4 +1,4 @@
-Welcome to the SWMF Quick Start Guide!
+Welcome to the SWMF User Guide!
 ======================================
 
 The Space Weather Modeling Framework (SWMF) is a multipurpose scientific tool
