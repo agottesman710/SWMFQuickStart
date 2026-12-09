@@ -12,7 +12,7 @@ learn how to run the Geospace model.
 
 .. note::
 
-   This Quick Start Guide is under active development.
+   This User Guide is under active development.
 
 Contents
 --------
@@ -28,6 +28,7 @@ Contents
 
 ..
    Future sections to add to the toctree above:
+   models
    solar
    planetary
    sun2mud
