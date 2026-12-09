@@ -97,7 +97,7 @@ the new intel ifx compilers on Athena, you can run the following command:
 The first time you run the Config.pl script, it will git clone every 
 model that is natively supported by the SWMF. If you want to only install
 a specific model, you can do so by appending the models to the -install
-flag. For example, to only install the Geospace model, you can run the
+flag. For example, to only install the Geospace configuration, you can run the
 following command:
 
 .. code-block:: console
